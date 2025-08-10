@@ -4,9 +4,6 @@
 
 Mini AlphaFold is a lightweight AI system for protein structure analysis that provides accessible computational biology tools without requiring massive computational resources. The system now incorporates industry-standard datasets (PDB, CB513, BindingDB, ChEMBL, SCOPe), pre-trained protein language models (ESM-2, ProtBERT), advanced molecular visualization tools, and experimental diffusion models for protein design. The application focuses on democratizing protein research through an intuitive Streamlit interface while maintaining computational efficiency with models ≤50M parameters.
 
-# User Preferences
-
-Preferred communication style: Simple, everyday language.
 
 # System Architecture
 
